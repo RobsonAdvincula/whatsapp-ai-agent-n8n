@@ -1,0 +1,34 @@
+{
+  "company": "Acme Services Lda",
+  "faqs": [
+    {
+      "question": "What are your prices?",
+      "answer": "Our plans start at €49/month for the Starter plan, €149/month for Professional, and custom pricing for Enterprise. All plans include onboarding support.",
+      "tags": ["pricing", "plans", "cost"]
+    },
+    {
+      "question": "What are your working hours?",
+      "answer": "Our team is available Monday to Friday, 9am–6pm (WET). This AI assistant is available 24/7 for general questions.",
+      "tags": ["hours", "availability", "support"]
+    },
+    {
+      "question": "How do I get started?",
+      "answer": "You can start by filling out our onboarding form or by talking to one of our consultants. I can connect you right now if you'd like.",
+      "tags": ["onboarding", "start", "signup"]
+    },
+    {
+      "question": "Do you offer a free trial?",
+      "answer": "Yes! We offer a 14-day free trial with no credit card required. You get full access to all Starter plan features.",
+      "tags": ["trial", "free", "test"]
+    }
+  ],
+  "escalation_triggers": [
+    "speak to a human",
+    "talk to someone",
+    "real person",
+    "complaint",
+    "refund",
+    "cancel my subscription"
+  ],
+  "out_of_scope_response": "I'm here to help with questions about our services, pricing, and onboarding. For anything else, I can connect you with our team directly."
+}
